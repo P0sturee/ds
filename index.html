@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Minha Princesa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">Oi, minha princesa 🤍</h1>
+    <p class="instruction">Antes da surpresa, preciso que vc clique no botão... se conseguir 😏</p>
+    <button id="trickyBtn">Clique aqui</button>
+  </div>
+
+  <script>
+    const btn = document.getElementById("trickyBtn");
+
+    // botão foge do dedo
+    btn.addEventListener("mouseover", () => {
+      let x = Math.floor(Math.random() * 80) + 10;
+      let y = Math.floor(Math.random() * 80) + 10;
+      btn.style.position = "absolute";
+      btn.style.left = x + "%";
+      btn.style.top = y + "%";
+    });
+
+    // quando clicar, vai pro poema
+    btn.addEventListener("click", () => {
+      window.location.href = "poema.html";
+    });
+  </script>
+</body>
+</html>
